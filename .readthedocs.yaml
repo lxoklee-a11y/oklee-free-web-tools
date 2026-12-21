@@ -1,0 +1,14 @@
+version: 2
+
+build:
+  os: ubuntu-24.04
+  tools:
+    python: "3.12"
+  jobs:
+    install:
+      - pip install "mkdocs>=1.6,<2"
+    pre_build:
+      - mkdir -p docs && cp README.md docs/index.md
+
+mkdocs:
+  configuration: mkdocs.yml
