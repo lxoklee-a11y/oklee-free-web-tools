@@ -1,0 +1,9 @@
+site_name: Oklee Free Web Tools
+site_description: A directory of nine free, independent web calculators and databases built by Oklee.
+site_url: !ENV [READTHEDOCS_CANONICAL_URL, ""]
+repo_url: https://github.com/lxoklee-a11y/oklee-free-web-tools
+docs_dir: docs
+theme:
+  name: readthedocs
+nav:
+  - Home: index.md
